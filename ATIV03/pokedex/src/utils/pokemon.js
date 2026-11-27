@@ -9,14 +9,21 @@ export const formatId = id => `#${String(id).padStart(3, '0')}`
 export const artworkUrl = id => `https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/${id}.png`
 export const FALLBACK_IMAGE = '/pokemon-placeholder.svg'
 
-export function createCatalog(data) {
-  return data.pokemon.map(pokemon => ({
+export function toCard(record) {
+  const pokemon = {
+    ...record,
+    types: record.types.map(name => ({ id: name, name })),
+    stats: Object.fromEntries(Object.keys(STAT_LABELS).map(key => [key, record[key]])),
+  }
+  return {
     ...pokemon,
     image: artworkUrl(pokemon.id),
     text: `${formatId(pokemon.id)} · ${pokemon.name}`,
     description: pokemon.types.map(type => type.name).join(' / '),
-    backgroundColors: pokemon.types.map(type => TYPE_COLORS[type.name.toLowerCase()] || TYPE_COLORS.unknown),
-  }))
+    backgroundColors: pokemon.types.length
+      ? pokemon.types.map(type => TYPE_COLORS[type.name.toLowerCase()] || TYPE_COLORS.unknown)
+      : [TYPE_COLORS.unknown],
+  }
 }
 
 export function filterPokemon(pokemon, { query = '', type = '', sort = 'id' } = {}) {

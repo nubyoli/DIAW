@@ -19,13 +19,9 @@ npm run dev
 
 ## Dados e imagens
 
-**Fonte principal:** `src/data/pokedex-data.json`, fornecido pela atividade. Nomes, IDs, tipos, os seis atributos, treinadores, insígnias e relações vêm exclusivamente desse arquivo. A aplicação não precisa de banco de dados nem de uma resposta da API para pesquisar, filtrar ou consultar detalhes.
+O catálogo e os detalhes são consultados na API Spring Boot em `/api/pokemons`. O frontend envia os cadastros, edições e exclusões à mesma API. Consulte as [instruções do projeto](../README.md) para configurar o MongoDB, importar os dados e iniciar o backend antes de abrir a interface.
 
-**Imagens:** sprites em pixel art da [PokéAPI](https://pokeapi.co/docs/v2#pokemon) e seu [repositório de sprites](https://github.com/PokeAPI/sprites). A coleção utiliza URLs de `sprites/pokemon/{id}.png`. Ao abrir os detalhes, uma consulta opcional a `https://pokeapi.co/api/v2/pokemon/{id}/` obtém `sprites.front_default`. Cards, detalhes e equipes usam `image-rendering: pixelated`. O efeito holográfico é uma camada independente; os sprites permanecem como imagens HTML nítidas.
-
-As consultas aos detalhes ficam em cache na memória durante a sessão, inclusive requisições simultâneas, e têm limite de 10 segundos. Se a consulta falhar, a imagem padrão continua disponível. Se a imagem externa também falhar, é exibido `public/pokemon-placeholder.svg`; os dados e controles locais continuam funcionando. As imagens externas exigem conexão; a aplicação não é um PWA e não oferece instalação offline.
-
-A paleta de cores é uma escolha visual do projeto em `src/data/pokemon-type-colors.js`; ela não é fornecida pela API. Os tipos utilizados para os filtros e cores são os do JSON da atividade, mesmo que uma classificação atual da API seja diferente.
+A aba de treinadores utiliza os dados estáticos da Atividade 03. As imagens continuam usando os sprites da PokéAPI com uma imagem local de substituição quando o sprite não está disponível.
 
 ## Organização
 
@@ -36,14 +32,16 @@ src/
     HoloCard.css         # Estilos do efeito holográfico
     PokemonCard.jsx      # Card com atributos
     PokemonDetails.jsx   # Modal com detalhes e treinadores
+    PokemonForm.jsx      # Cadastro e edição pela API
     PokemonImage.jsx     # Imagem com alternativa local
     SearchBar.jsx        # Pesquisa, filtro e ordenação
     StatList.jsx         # Atributos compactos ou em barras
     TrainerList.jsx      # Treinadores e equipes
     TypeBadges.jsx       # Identificação visual dos tipos
   data/
-    pokedex-data.json
+    trainers.json
     pokemon-type-colors.js
+  services/catalog.js     # Requisições ao backend Spring Boot
   services/pokeapi.js     # Consulta opcional e cache de imagens
   utils/pokemon.js        # Catálogo, pesquisa e ordenação
   App.jsx                # Estados, navegação e paginação

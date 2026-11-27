@@ -1,81 +1,81 @@
 {
   "types": [
     {
-      "id": 0,
+      "_id": 0,
       "name": "Typeless"
     },
     {
-      "id": 1,
+      "_id": 1,
       "name": "Normal"
     },
     {
-      "id": 2,
+      "_id": 2,
       "name": "Fire"
     },
     {
-      "id": 3,
+      "_id": 3,
       "name": "Water"
     },
     {
-      "id": 4,
+      "_id": 4,
       "name": "Grass"
     },
     {
-      "id": 5,
+      "_id": 5,
       "name": "Electric"
     },
     {
-      "id": 6,
+      "_id": 6,
       "name": "Ice"
     },
     {
-      "id": 7,
+      "_id": 7,
       "name": "Fighting"
     },
     {
-      "id": 8,
+      "_id": 8,
       "name": "Poison"
     },
     {
-      "id": 9,
+      "_id": 9,
       "name": "Ground"
     },
     {
-      "id": 10,
+      "_id": 10,
       "name": "Flying"
     },
     {
-      "id": 11,
+      "_id": 11,
       "name": "Psychic"
     },
     {
-      "id": 12,
+      "_id": 12,
       "name": "Bug"
     },
     {
-      "id": 13,
+      "_id": 13,
       "name": "Rock"
     },
     {
-      "id": 14,
+      "_id": 14,
       "name": "Ghost"
     },
     {
-      "id": 15,
+      "_id": 15,
       "name": "Dark"
     },
     {
-      "id": 16,
+      "_id": 16,
       "name": "Dragon"
     },
     {
-      "id": 17,
+      "_id": 17,
       "name": "Steel"
     }
   ],
   "pokemon": [
     {
-      "id": 1,
+      "_id": 1,
       "name": "Bulbasaur",
       "stats": {
         "hp": 45,
@@ -87,17 +87,17 @@
       },
       "types": [
         {
-          "id": 4,
+          "_id": 4,
           "name": "Grass"
         },
         {
-          "id": 8,
+          "_id": 8,
           "name": "Poison"
         }
       ]
     },
     {
-      "id": 2,
+      "_id": 2,
       "name": "Ivysaur",
       "stats": {
         "hp": 60,
@@ -109,17 +109,17 @@
       },
       "types": [
         {
-          "id": 4,
+          "_id": 4,
           "name": "Grass"
         },
         {
-          "id": 8,
+          "_id": 8,
           "name": "Poison"
         }
       ]
     },
     {
-      "id": 3,
+      "_id": 3,
       "name": "Venusaur",
       "stats": {
         "hp": 80,
@@ -131,17 +131,17 @@
       },
       "types": [
         {
-          "id": 4,
+          "_id": 4,
           "name": "Grass"
         },
         {
-          "id": 8,
+          "_id": 8,
           "name": "Poison"
         }
       ]
     },
     {
-      "id": 4,
+      "_id": 4,
       "name": "Charmander",
       "stats": {
         "hp": 39,
@@ -153,13 +153,13 @@
       },
       "types": [
         {
-          "id": 2,
+          "_id": 2,
           "name": "Fire"
         }
       ]
     },
     {
-      "id": 5,
+      "_id": 5,
       "name": "Charmeleon",
       "stats": {
         "hp": 58,
@@ -171,13 +171,13 @@
       },
       "types": [
         {
-          "id": 2,
+          "_id": 2,
           "name": "Fire"
         }
       ]
     },
     {
-      "id": 6,
+      "_id": 6,
       "name": "Charizard",
       "stats": {
         "hp": 78,
@@ -189,17 +189,17 @@
       },
       "types": [
         {
-          "id": 2,
+          "_id": 2,
           "name": "Fire"
         },
         {
-          "id": 10,
+          "_id": 10,
           "name": "Flying"
         }
       ]
     },
     {
-      "id": 7,
+      "_id": 7,
       "name": "Squirtle",
       "stats": {
         "hp": 44,
@@ -211,13 +211,13 @@
       },
       "types": [
         {
-          "id": 3,
+          "_id": 3,
           "name": "Water"
         }
       ]
     },
     {
-      "id": 8,
+      "_id": 8,
       "name": "Wartortle",
       "stats": {
         "hp": 59,
@@ -229,13 +229,13 @@
       },
       "types": [
         {
-          "id": 3,
+          "_id": 3,
           "name": "Water"
         }
       ]
     },
     {
-      "id": 9,
+      "_id": 9,
       "name": "Blastoise",
       "stats": {
         "hp": 79,
@@ -247,13 +247,13 @@
       },
       "types": [
         {
-          "id": 3,
+          "_id": 3,
           "name": "Water"
         }
       ]
     },
     {
-      "id": 10,
+      "_id": 10,
       "name": "Caterpie",
       "stats": {
         "hp": 45,
@@ -265,13 +265,13 @@
       },
       "types": [
         {
-          "id": 12,
+          "_id": 12,
           "name": "Bug"
         }
       ]
     },
     {
-      "id": 11,
+      "_id": 11,
       "name": "Metapod",
       "stats": {
         "hp": 50,
@@ -283,13 +283,13 @@
       },
       "types": [
         {
-          "id": 12,
+          "_id": 12,
           "name": "Bug"
         }
       ]
     },
     {
-      "id": 12,
+      "_id": 12,
       "name": "Butterfree",
       "stats": {
         "hp": 60,
@@ -301,17 +301,17 @@
       },
       "types": [
         {
-          "id": 12,
+          "_id": 12,
           "name": "Bug"
         },
         {
-          "id": 10,
+          "_id": 10,
           "name": "Flying"
         }
       ]
     },
     {
-      "id": 13,
+      "_id": 13,
       "name": "Weedle",
       "stats": {
         "hp": 40,
@@ -323,17 +323,17 @@
       },
       "types": [
         {
-          "id": 12,
+          "_id": 12,
           "name": "Bug"
         },
         {
-          "id": 8,
+          "_id": 8,
           "name": "Poison"
         }
       ]
     },
     {
-      "id": 14,
+      "_id": 14,
       "name": "Kakuna",
       "stats": {
         "hp": 45,
@@ -345,17 +345,17 @@
       },
       "types": [
         {
-          "id": 12,
+          "_id": 12,
           "name": "Bug"
         },
         {
-          "id": 8,
+          "_id": 8,
           "name": "Poison"
         }
       ]
     },
     {
-      "id": 15,
+      "_id": 15,
       "name": "Beedrill",
       "stats": {
         "hp": 65,
@@ -367,17 +367,17 @@
       },
       "types": [
         {
-          "id": 12,
+          "_id": 12,
           "name": "Bug"
         },
         {
-          "id": 8,
+          "_id": 8,
           "name": "Poison"
         }
       ]
     },
     {
-      "id": 16,
+      "_id": 16,
       "name": "Pidgey",
       "stats": {
         "hp": 40,
@@ -389,17 +389,17 @@
       },
       "types": [
         {
-          "id": 1,
+          "_id": 1,
           "name": "Normal"
         },
         {
-          "id": 10,
+          "_id": 10,
           "name": "Flying"
         }
       ]
     },
     {
-      "id": 17,
+      "_id": 17,
       "name": "Pidgeotto",
       "stats": {
         "hp": 63,
@@ -411,17 +411,17 @@
       },
       "types": [
         {
-          "id": 1,
+          "_id": 1,
           "name": "Normal"
         },
         {
-          "id": 10,
+          "_id": 10,
           "name": "Flying"
         }
       ]
     },
     {
-      "id": 18,
+      "_id": 18,
       "name": "Pidgeot",
       "stats": {
         "hp": 83,
@@ -433,17 +433,17 @@
       },
       "types": [
         {
-          "id": 1,
+          "_id": 1,
           "name": "Normal"
         },
         {
-          "id": 10,
+          "_id": 10,
           "name": "Flying"
         }
       ]
     },
     {
-      "id": 19,
+      "_id": 19,
       "name": "Rattata",
       "stats": {
         "hp": 30,
@@ -455,13 +455,13 @@
       },
       "types": [
         {
-          "id": 1,
+          "_id": 1,
           "name": "Normal"
         }
       ]
     },
     {
-      "id": 20,
+      "_id": 20,
       "name": "Raticate",
       "stats": {
         "hp": 55,
@@ -473,13 +473,13 @@
       },
       "types": [
         {
-          "id": 1,
+          "_id": 1,
           "name": "Normal"
         }
       ]
     },
     {
-      "id": 21,
+      "_id": 21,
       "name": "Spearow",
       "stats": {
         "hp": 40,
@@ -491,17 +491,17 @@
       },
       "types": [
         {
-          "id": 1,
+          "_id": 1,
           "name": "Normal"
         },
         {
-          "id": 10,
+          "_id": 10,
           "name": "Flying"
         }
       ]
     },
     {
-      "id": 22,
+      "_id": 22,
       "name": "Fearow",
       "stats": {
         "hp": 65,
@@ -513,17 +513,17 @@
       },
       "types": [
         {
-          "id": 1,
+          "_id": 1,
           "name": "Normal"
         },
         {
-          "id": 10,
+          "_id": 10,
           "name": "Flying"
         }
       ]
     },
     {
-      "id": 23,
+      "_id": 23,
       "name": "Ekans",
       "stats": {
         "hp": 30,
@@ -535,13 +535,13 @@
       },
       "types": [
         {
-          "id": 8,
+          "_id": 8,
           "name": "Poison"
         }
       ]
     },
     {
-      "id": 24,
+      "_id": 24,
       "name": "Arbok",
       "stats": {
         "hp": 60,
@@ -553,13 +553,13 @@
       },
       "types": [
         {
-          "id": 8,
+          "_id": 8,
           "name": "Poison"
         }
       ]
     },
     {
-      "id": 25,
+      "_id": 25,
       "name": "Pikachu",
       "stats": {
         "hp": 35,
@@ -571,13 +571,13 @@
       },
       "types": [
         {
-          "id": 5,
+          "_id": 5,
           "name": "Electric"
         }
       ]
     },
     {
-      "id": 26,
+      "_id": 26,
       "name": "Raichu",
       "stats": {
         "hp": 60,
@@ -589,13 +589,13 @@
       },
       "types": [
         {
-          "id": 5,
+          "_id": 5,
           "name": "Electric"
         }
       ]
     },
     {
-      "id": 27,
+      "_id": 27,
       "name": "Sandshrew",
       "stats": {
         "hp": 50,
@@ -607,13 +607,13 @@
       },
       "types": [
         {
-          "id": 9,
+          "_id": 9,
           "name": "Ground"
         }
       ]
     },
     {
-      "id": 28,
+      "_id": 28,
       "name": "Sandslash",
       "stats": {
         "hp": 75,
@@ -625,13 +625,13 @@
       },
       "types": [
         {
-          "id": 9,
+          "_id": 9,
           "name": "Ground"
         }
       ]
     },
     {
-      "id": 29,
+      "_id": 29,
       "name": "NidoranF",
       "stats": {
         "hp": 55,
@@ -643,13 +643,13 @@
       },
       "types": [
         {
-          "id": 8,
+          "_id": 8,
           "name": "Poison"
         }
       ]
     },
     {
-      "id": 30,
+      "_id": 30,
       "name": "Nidorina",
       "stats": {
         "hp": 70,
@@ -661,13 +661,13 @@
       },
       "types": [
         {
-          "id": 8,
+          "_id": 8,
           "name": "Poison"
         }
       ]
     },
     {
-      "id": 31,
+      "_id": 31,
       "name": "Nidoqueen",
       "stats": {
         "hp": 90,
@@ -679,17 +679,17 @@
       },
       "types": [
         {
-          "id": 8,
+          "_id": 8,
           "name": "Poison"
         },
         {
-          "id": 9,
+          "_id": 9,
           "name": "Ground"
         }
       ]
     },
     {
-      "id": 32,
+      "_id": 32,
       "name": "NidoranM",
       "stats": {
         "hp": 55,
@@ -701,13 +701,13 @@
       },
       "types": [
         {
-          "id": 8,
+          "_id": 8,
           "name": "Poison"
         }
       ]
     },
     {
-      "id": 33,
+      "_id": 33,
       "name": "Nidorino",
       "stats": {
         "hp": 61,
@@ -719,13 +719,13 @@
       },
       "types": [
         {
-          "id": 8,
+          "_id": 8,
           "name": "Poison"
         }
       ]
     },
     {
-      "id": 34,
+      "_id": 34,
       "name": "Nidoking",
       "stats": {
         "hp": 81,
@@ -737,17 +737,17 @@
       },
       "types": [
         {
-          "id": 8,
+          "_id": 8,
           "name": "Poison"
         },
         {
-          "id": 9,
+          "_id": 9,
           "name": "Ground"
         }
       ]
     },
     {
-      "id": 35,
+      "_id": 35,
       "name": "Clefairy",
       "stats": {
         "hp": 70,
@@ -759,13 +759,13 @@
       },
       "types": [
         {
-          "id": 1,
+          "_id": 1,
           "name": "Normal"
         }
       ]
     },
     {
-      "id": 36,
+      "_id": 36,
       "name": "Clefable",
       "stats": {
         "hp": 95,
@@ -777,13 +777,13 @@
       },
       "types": [
         {
-          "id": 1,
+          "_id": 1,
           "name": "Normal"
         }
       ]
     },
     {
-      "id": 37,
+      "_id": 37,
       "name": "Vulpix",
       "stats": {
         "hp": 38,
@@ -795,13 +795,13 @@
       },
       "types": [
         {
-          "id": 2,
+          "_id": 2,
           "name": "Fire"
         }
       ]
     },
     {
-      "id": 38,
+      "_id": 38,
       "name": "Ninetales",
       "stats": {
         "hp": 73,
@@ -813,13 +813,13 @@
       },
       "types": [
         {
-          "id": 2,
+          "_id": 2,
           "name": "Fire"
         }
       ]
     },
     {
-      "id": 39,
+      "_id": 39,
       "name": "Jigglypuff",
       "stats": {
         "hp": 115,
@@ -831,13 +831,13 @@
       },
       "types": [
         {
-          "id": 1,
+          "_id": 1,
           "name": "Normal"
         }
       ]
     },
     {
-      "id": 40,
+      "_id": 40,
       "name": "Wigglytuff",
       "stats": {
         "hp": 140,
@@ -849,13 +849,13 @@
       },
       "types": [
         {
-          "id": 1,
+          "_id": 1,
           "name": "Normal"
         }
       ]
     },
     {
-      "id": 41,
+      "_id": 41,
       "name": "Zubat",
       "stats": {
         "hp": 40,
@@ -867,17 +867,17 @@
       },
       "types": [
         {
-          "id": 8,
+          "_id": 8,
           "name": "Poison"
         },
         {
-          "id": 10,
+          "_id": 10,
           "name": "Flying"
         }
       ]
     },
     {
-      "id": 42,
+      "_id": 42,
       "name": "Golbat",
       "stats": {
         "hp": 75,
@@ -889,17 +889,17 @@
       },
       "types": [
         {
-          "id": 8,
+          "_id": 8,
           "name": "Poison"
         },
         {
-          "id": 10,
+          "_id": 10,
           "name": "Flying"
         }
       ]
     },
     {
-      "id": 43,
+      "_id": 43,
       "name": "Oddish",
       "stats": {
         "hp": 45,
@@ -911,17 +911,17 @@
       },
       "types": [
         {
-          "id": 4,
+          "_id": 4,
           "name": "Grass"
         },
         {
-          "id": 8,
+          "_id": 8,
           "name": "Poison"
         }
       ]
     },
     {
-      "id": 44,
+      "_id": 44,
       "name": "Gloom",
       "stats": {
         "hp": 60,
@@ -933,17 +933,17 @@
       },
       "types": [
         {
-          "id": 4,
+          "_id": 4,
           "name": "Grass"
         },
         {
-          "id": 8,
+          "_id": 8,
           "name": "Poison"
         }
       ]
     },
     {
-      "id": 45,
+      "_id": 45,
       "name": "Vileplume",
       "stats": {
         "hp": 75,
@@ -955,17 +955,17 @@
       },
       "types": [
         {
-          "id": 4,
+          "_id": 4,
           "name": "Grass"
         },
         {
-          "id": 8,
+          "_id": 8,
           "name": "Poison"
         }
       ]
     },
     {
-      "id": 46,
+      "_id": 46,
       "name": "Paras",
       "stats": {
         "hp": 35,
@@ -977,17 +977,17 @@
       },
       "types": [
         {
-          "id": 12,
+          "_id": 12,
           "name": "Bug"
         },
         {
-          "id": 4,
+          "_id": 4,
           "name": "Grass"
         }
       ]
     },
     {
-      "id": 47,
+      "_id": 47,
       "name": "Parasect",
       "stats": {
         "hp": 60,
@@ -999,17 +999,17 @@
       },
       "types": [
         {
-          "id": 12,
+          "_id": 12,
           "name": "Bug"
         },
         {
-          "id": 4,
+          "_id": 4,
           "name": "Grass"
         }
       ]
     },
     {
-      "id": 48,
+      "_id": 48,
       "name": "Venonat",
       "stats": {
         "hp": 60,
@@ -1021,17 +1021,17 @@
       },
       "types": [
         {
-          "id": 12,
+          "_id": 12,
           "name": "Bug"
         },
         {
-          "id": 8,
+          "_id": 8,
           "name": "Poison"
         }
       ]
     },
     {
-      "id": 49,
+      "_id": 49,
       "name": "Venomoth",
       "stats": {
         "hp": 70,
@@ -1043,17 +1043,17 @@
       },
       "types": [
         {
-          "id": 12,
+          "_id": 12,
           "name": "Bug"
         },
         {
-          "id": 8,
+          "_id": 8,
           "name": "Poison"
         }
       ]
     },
     {
-      "id": 50,
+      "_id": 50,
       "name": "Diglett",
       "stats": {
         "hp": 10,
@@ -1065,13 +1065,13 @@
       },
       "types": [
         {
-          "id": 9,
+          "_id": 9,
           "name": "Ground"
         }
       ]
     },
     {
-      "id": 51,
+      "_id": 51,
       "name": "Dugtrio",
       "stats": {
         "hp": 35,
@@ -1083,13 +1083,13 @@
       },
       "types": [
         {
-          "id": 9,
+          "_id": 9,
           "name": "Ground"
         }
       ]
     },
     {
-      "id": 52,
+      "_id": 52,
       "name": "Meowth",
       "stats": {
         "hp": 40,
@@ -1101,13 +1101,13 @@
       },
       "types": [
         {
-          "id": 1,
+          "_id": 1,
           "name": "Normal"
         }
       ]
     },
     {
-      "id": 53,
+      "_id": 53,
       "name": "Persian",
       "stats": {
         "hp": 65,
@@ -1119,13 +1119,13 @@
       },
       "types": [
         {
-          "id": 1,
+          "_id": 1,
           "name": "Normal"
         }
       ]
     },
     {
-      "id": 54,
+      "_id": 54,
       "name": "Psyduck",
       "stats": {
         "hp": 50,
@@ -1137,13 +1137,13 @@
       },
       "types": [
         {
-          "id": 3,
+          "_id": 3,
           "name": "Water"
         }
       ]
     },
     {
-      "id": 55,
+      "_id": 55,
       "name": "Golduck",
       "stats": {
         "hp": 80,
@@ -1155,13 +1155,13 @@
       },
       "types": [
         {
-          "id": 3,
+          "_id": 3,
           "name": "Water"
         }
       ]
     },
     {
-      "id": 56,
+      "_id": 56,
       "name": "Mankey",
       "stats": {
         "hp": 40,
@@ -1173,13 +1173,13 @@
       },
       "types": [
         {
-          "id": 7,
+          "_id": 7,
           "name": "Fighting"
         }
       ]
     },
     {
-      "id": 57,
+      "_id": 57,
       "name": "Primeape",
       "stats": {
         "hp": 65,
@@ -1191,13 +1191,13 @@
       },
       "types": [
         {
-          "id": 7,
+          "_id": 7,
           "name": "Fighting"
         }
       ]
     },
     {
-      "id": 58,
+      "_id": 58,
       "name": "Growlithe",
       "stats": {
         "hp": 55,
@@ -1209,13 +1209,13 @@
       },
       "types": [
         {
-          "id": 2,
+          "_id": 2,
           "name": "Fire"
         }
       ]
     },
     {
-      "id": 59,
+      "_id": 59,
       "name": "Arcanine",
       "stats": {
         "hp": 90,
@@ -1227,13 +1227,13 @@
       },
       "types": [
         {
-          "id": 2,
+          "_id": 2,
           "name": "Fire"
         }
       ]
     },
     {
-      "id": 60,
+      "_id": 60,
       "name": "Poliwag",
       "stats": {
         "hp": 40,
@@ -1245,13 +1245,13 @@
       },
       "types": [
         {
-          "id": 3,
+          "_id": 3,
           "name": "Water"
         }
       ]
     },
     {
-      "id": 61,
+      "_id": 61,
       "name": "Poliwhirl",
       "stats": {
         "hp": 65,
@@ -1263,13 +1263,13 @@
       },
       "types": [
         {
-          "id": 3,
+          "_id": 3,
           "name": "Water"
         }
       ]
     },
     {
-      "id": 62,
+      "_id": 62,
       "name": "Poliwrath",
       "stats": {
         "hp": 90,
@@ -1281,17 +1281,17 @@
       },
       "types": [
         {
-          "id": 3,
+          "_id": 3,
           "name": "Water"
         },
         {
-          "id": 7,
+          "_id": 7,
           "name": "Fighting"
         }
       ]
     },
     {
-      "id": 63,
+      "_id": 63,
       "name": "Abra",
       "stats": {
         "hp": 25,
@@ -1303,13 +1303,13 @@
       },
       "types": [
         {
-          "id": 11,
+          "_id": 11,
           "name": "Psychic"
         }
       ]
     },
     {
-      "id": 64,
+      "_id": 64,
       "name": "Kadabra",
       "stats": {
         "hp": 40,
@@ -1321,13 +1321,13 @@
       },
       "types": [
         {
-          "id": 11,
+          "_id": 11,
           "name": "Psychic"
         }
       ]
     },
     {
-      "id": 65,
+      "_id": 65,
       "name": "Alakazam",
       "stats": {
         "hp": 55,
@@ -1339,13 +1339,13 @@
       },
       "types": [
         {
-          "id": 11,
+          "_id": 11,
           "name": "Psychic"
         }
       ]
     },
     {
-      "id": 66,
+      "_id": 66,
       "name": "Machop",
       "stats": {
         "hp": 70,
@@ -1357,13 +1357,13 @@
       },
       "types": [
         {
-          "id": 7,
+          "_id": 7,
           "name": "Fighting"
         }
       ]
     },
     {
-      "id": 67,
+      "_id": 67,
       "name": "Machoke",
       "stats": {
         "hp": 80,
@@ -1375,13 +1375,13 @@
       },
       "types": [
         {
-          "id": 7,
+          "_id": 7,
           "name": "Fighting"
         }
       ]
     },
     {
-      "id": 68,
+      "_id": 68,
       "name": "Machamp",
       "stats": {
         "hp": 90,
@@ -1393,13 +1393,13 @@
       },
       "types": [
         {
-          "id": 7,
+          "_id": 7,
           "name": "Fighting"
         }
       ]
     },
     {
-      "id": 69,
+      "_id": 69,
       "name": "Bellsprout",
       "stats": {
         "hp": 50,
@@ -1411,17 +1411,17 @@
       },
       "types": [
         {
-          "id": 4,
+          "_id": 4,
           "name": "Grass"
         },
         {
-          "id": 8,
+          "_id": 8,
           "name": "Poison"
         }
       ]
     },
     {
-      "id": 70,
+      "_id": 70,
       "name": "Weepinbell",
       "stats": {
         "hp": 65,
@@ -1433,17 +1433,17 @@
       },
       "types": [
         {
-          "id": 4,
+          "_id": 4,
           "name": "Grass"
         },
         {
-          "id": 8,
+          "_id": 8,
           "name": "Poison"
         }
       ]
     },
     {
-      "id": 71,
+      "_id": 71,
       "name": "Victreebel",
       "stats": {
         "hp": 80,
@@ -1455,17 +1455,17 @@
       },
       "types": [
         {
-          "id": 4,
+          "_id": 4,
           "name": "Grass"
         },
         {
-          "id": 8,
+          "_id": 8,
           "name": "Poison"
         }
       ]
     },
     {
-      "id": 72,
+      "_id": 72,
       "name": "Tentacool",
       "stats": {
         "hp": 40,
@@ -1477,17 +1477,17 @@
       },
       "types": [
         {
-          "id": 3,
+          "_id": 3,
           "name": "Water"
         },
         {
-          "id": 8,
+          "_id": 8,
           "name": "Poison"
         }
       ]
     },
     {
-      "id": 73,
+      "_id": 73,
       "name": "Tentacruel",
       "stats": {
         "hp": 80,
@@ -1499,17 +1499,17 @@
       },
       "types": [
         {
-          "id": 3,
+          "_id": 3,
           "name": "Water"
         },
         {
-          "id": 8,
+          "_id": 8,
           "name": "Poison"
         }
       ]
     },
     {
-      "id": 74,
+      "_id": 74,
       "name": "Geodude",
       "stats": {
         "hp": 40,
@@ -1521,17 +1521,17 @@
       },
       "types": [
         {
-          "id": 13,
+          "_id": 13,
           "name": "Rock"
         },
         {
-          "id": 9,
+          "_id": 9,
           "name": "Ground"
         }
       ]
     },
     {
-      "id": 75,
+      "_id": 75,
       "name": "Graveler",
       "stats": {
         "hp": 55,
@@ -1543,17 +1543,17 @@
       },
       "types": [
         {
-          "id": 13,
+          "_id": 13,
           "name": "Rock"
         },
         {
-          "id": 9,
+          "_id": 9,
           "name": "Ground"
         }
       ]
     },
     {
-      "id": 76,
+      "_id": 76,
       "name": "Golem",
       "stats": {
         "hp": 80,
@@ -1565,17 +1565,17 @@
       },
       "types": [
         {
-          "id": 13,
+          "_id": 13,
           "name": "Rock"
         },
         {
-          "id": 9,
+          "_id": 9,
           "name": "Ground"
         }
       ]
     },
     {
-      "id": 77,
+      "_id": 77,
       "name": "Ponyta",
       "stats": {
         "hp": 50,
@@ -1587,13 +1587,13 @@
       },
       "types": [
         {
-          "id": 2,
+          "_id": 2,
           "name": "Fire"
         }
       ]
     },
     {
-      "id": 78,
+      "_id": 78,
       "name": "Rapidash",
       "stats": {
         "hp": 65,
@@ -1605,13 +1605,13 @@
       },
       "types": [
         {
-          "id": 2,
+          "_id": 2,
           "name": "Fire"
         }
       ]
     },
     {
-      "id": 79,
+      "_id": 79,
       "name": "Slowpoke",
       "stats": {
         "hp": 90,
@@ -1623,17 +1623,17 @@
       },
       "types": [
         {
-          "id": 3,
+          "_id": 3,
           "name": "Water"
         },
         {
-          "id": 11,
+          "_id": 11,
           "name": "Psychic"
         }
       ]
     },
     {
-      "id": 80,
+      "_id": 80,
       "name": "Slowbro",
       "stats": {
         "hp": 95,
@@ -1645,17 +1645,17 @@
       },
       "types": [
         {
-          "id": 3,
+          "_id": 3,
           "name": "Water"
         },
         {
-          "id": 11,
+          "_id": 11,
           "name": "Psychic"
         }
       ]
     },
     {
-      "id": 81,
+      "_id": 81,
       "name": "Magnemite",
       "stats": {
         "hp": 25,
@@ -1667,17 +1667,17 @@
       },
       "types": [
         {
-          "id": 5,
+          "_id": 5,
           "name": "Electric"
         },
         {
-          "id": 17,
+          "_id": 17,
           "name": "Steel"
         }
       ]
     },
     {
-      "id": 82,
+      "_id": 82,
       "name": "Magneton",
       "stats": {
         "hp": 50,
@@ -1689,17 +1689,17 @@
       },
       "types": [
         {
-          "id": 5,
+          "_id": 5,
           "name": "Electric"
         },
         {
-          "id": 17,
+          "_id": 17,
           "name": "Steel"
         }
       ]
     },
     {
-      "id": 83,
+      "_id": 83,
       "name": "Farfetch'd",
       "stats": {
         "hp": 52,
@@ -1711,17 +1711,17 @@
       },
       "types": [
         {
-          "id": 1,
+          "_id": 1,
           "name": "Normal"
         },
         {
-          "id": 10,
+          "_id": 10,
           "name": "Flying"
         }
       ]
     },
     {
-      "id": 84,
+      "_id": 84,
       "name": "Doduo",
       "stats": {
         "hp": 35,
@@ -1733,17 +1733,17 @@
       },
       "types": [
         {
-          "id": 1,
+          "_id": 1,
           "name": "Normal"
         },
         {
-          "id": 10,
+          "_id": 10,
           "name": "Flying"
         }
       ]
     },
     {
-      "id": 85,
+      "_id": 85,
       "name": "Dodrio",
       "stats": {
         "hp": 60,
@@ -1755,17 +1755,17 @@
       },
       "types": [
         {
-          "id": 1,
+          "_id": 1,
           "name": "Normal"
         },
         {
-          "id": 10,
+          "_id": 10,
           "name": "Flying"
         }
       ]
     },
     {
-      "id": 86,
+      "_id": 86,
       "name": "Seel",
       "stats": {
         "hp": 65,
@@ -1777,13 +1777,13 @@
       },
       "types": [
         {
-          "id": 3,
+          "_id": 3,
           "name": "Water"
         }
       ]
     },
     {
-      "id": 87,
+      "_id": 87,
       "name": "Dewgong",
       "stats": {
         "hp": 90,
@@ -1795,17 +1795,17 @@
       },
       "types": [
         {
-          "id": 3,
+          "_id": 3,
           "name": "Water"
         },
         {
-          "id": 6,
+          "_id": 6,
           "name": "Ice"
         }
       ]
     },
     {
-      "id": 88,
+      "_id": 88,
       "name": "Grimer",
       "stats": {
         "hp": 80,
@@ -1817,13 +1817,13 @@
       },
       "types": [
         {
-          "id": 8,
+          "_id": 8,
           "name": "Poison"
         }
       ]
     },
     {
-      "id": 89,
+      "_id": 89,
       "name": "Muk",
       "stats": {
         "hp": 105,
@@ -1835,13 +1835,13 @@
       },
       "types": [
         {
-          "id": 8,
+          "_id": 8,
           "name": "Poison"
         }
       ]
     },
     {
-      "id": 90,
+      "_id": 90,
       "name": "Shellder",
       "stats": {
         "hp": 30,
@@ -1853,13 +1853,13 @@
       },
       "types": [
         {
-          "id": 3,
+          "_id": 3,
           "name": "Water"
         }
       ]
     },
     {
-      "id": 91,
+      "_id": 91,
       "name": "Cloyster",
       "stats": {
         "hp": 50,
@@ -1871,17 +1871,17 @@
       },
       "types": [
         {
-          "id": 3,
+          "_id": 3,
           "name": "Water"
         },
         {
-          "id": 6,
+          "_id": 6,
           "name": "Ice"
         }
       ]
     },
     {
-      "id": 92,
+      "_id": 92,
       "name": "Gastly",
       "stats": {
         "hp": 30,
@@ -1893,17 +1893,17 @@
       },
       "types": [
         {
-          "id": 14,
+          "_id": 14,
           "name": "Ghost"
         },
         {
-          "id": 8,
+          "_id": 8,
           "name": "Poison"
         }
       ]
     },
     {
-      "id": 93,
+      "_id": 93,
       "name": "Haunter",
       "stats": {
         "hp": 45,
@@ -1915,17 +1915,17 @@
       },
       "types": [
         {
-          "id": 14,
+          "_id": 14,
           "name": "Ghost"
         },
         {
-          "id": 8,
+          "_id": 8,
           "name": "Poison"
         }
       ]
     },
     {
-      "id": 94,
+      "_id": 94,
       "name": "Gengar",
       "stats": {
         "hp": 60,
@@ -1937,17 +1937,17 @@
       },
       "types": [
         {
-          "id": 14,
+          "_id": 14,
           "name": "Ghost"
         },
         {
-          "id": 8,
+          "_id": 8,
           "name": "Poison"
         }
       ]
     },
     {
-      "id": 95,
+      "_id": 95,
       "name": "Onix",
       "stats": {
         "hp": 35,
@@ -1959,17 +1959,17 @@
       },
       "types": [
         {
-          "id": 13,
+          "_id": 13,
           "name": "Rock"
         },
         {
-          "id": 9,
+          "_id": 9,
           "name": "Ground"
         }
       ]
     },
     {
-      "id": 96,
+      "_id": 96,
       "name": "Drowzee",
       "stats": {
         "hp": 60,
@@ -1981,13 +1981,13 @@
       },
       "types": [
         {
-          "id": 11,
+          "_id": 11,
           "name": "Psychic"
         }
       ]
     },
     {
-      "id": 97,
+      "_id": 97,
       "name": "Hypno",
       "stats": {
         "hp": 85,
@@ -1999,13 +1999,13 @@
       },
       "types": [
         {
-          "id": 11,
+          "_id": 11,
           "name": "Psychic"
         }
       ]
     },
     {
-      "id": 98,
+      "_id": 98,
       "name": "Krabby",
       "stats": {
         "hp": 30,
@@ -2017,13 +2017,13 @@
       },
       "types": [
         {
-          "id": 3,
+          "_id": 3,
           "name": "Water"
         }
       ]
     },
     {
-      "id": 99,
+      "_id": 99,
       "name": "Kingler",
       "stats": {
         "hp": 55,
@@ -2035,13 +2035,13 @@
       },
       "types": [
         {
-          "id": 3,
+          "_id": 3,
           "name": "Water"
         }
       ]
     },
     {
-      "id": 100,
+      "_id": 100,
       "name": "Voltorb",
       "stats": {
         "hp": 40,
@@ -2053,13 +2053,13 @@
       },
       "types": [
         {
-          "id": 5,
+          "_id": 5,
           "name": "Electric"
         }
       ]
     },
     {
-      "id": 101,
+      "_id": 101,
       "name": "Electrode",
       "stats": {
         "hp": 60,
@@ -2071,13 +2071,13 @@
       },
       "types": [
         {
-          "id": 5,
+          "_id": 5,
           "name": "Electric"
         }
       ]
     },
     {
-      "id": 102,
+      "_id": 102,
       "name": "Exeggcute",
       "stats": {
         "hp": 60,
@@ -2089,17 +2089,17 @@
       },
       "types": [
         {
-          "id": 4,
+          "_id": 4,
           "name": "Grass"
         },
         {
-          "id": 11,
+          "_id": 11,
           "name": "Psychic"
         }
       ]
     },
     {
-      "id": 103,
+      "_id": 103,
       "name": "Exeggutor",
       "stats": {
         "hp": 95,
@@ -2111,17 +2111,17 @@
       },
       "types": [
         {
-          "id": 4,
+          "_id": 4,
           "name": "Grass"
         },
         {
-          "id": 11,
+          "_id": 11,
           "name": "Psychic"
         }
       ]
     },
     {
-      "id": 104,
+      "_id": 104,
       "name": "Cubone",
       "stats": {
         "hp": 50,
@@ -2133,13 +2133,13 @@
       },
       "types": [
         {
-          "id": 9,
+          "_id": 9,
           "name": "Ground"
         }
       ]
     },
     {
-      "id": 105,
+      "_id": 105,
       "name": "Marowak",
       "stats": {
         "hp": 60,
@@ -2151,13 +2151,13 @@
       },
       "types": [
         {
-          "id": 9,
+          "_id": 9,
           "name": "Ground"
         }
       ]
     },
     {
-      "id": 106,
+      "_id": 106,
       "name": "Hitmonlee",
       "stats": {
         "hp": 50,
@@ -2169,13 +2169,13 @@
       },
       "types": [
         {
-          "id": 7,
+          "_id": 7,
           "name": "Fighting"
         }
       ]
     },
     {
-      "id": 107,
+      "_id": 107,
       "name": "Hitmonchan",
       "stats": {
         "hp": 50,
@@ -2187,13 +2187,13 @@
       },
       "types": [
         {
-          "id": 7,
+          "_id": 7,
           "name": "Fighting"
         }
       ]
     },
     {
-      "id": 108,
+      "_id": 108,
       "name": "Lickitung",
       "stats": {
         "hp": 90,
@@ -2205,13 +2205,13 @@
       },
       "types": [
         {
-          "id": 1,
+          "_id": 1,
           "name": "Normal"
         }
       ]
     },
     {
-      "id": 109,
+      "_id": 109,
       "name": "Koffing",
       "stats": {
         "hp": 40,
@@ -2223,13 +2223,13 @@
       },
       "types": [
         {
-          "id": 8,
+          "_id": 8,
           "name": "Poison"
         }
       ]
     },
     {
-      "id": 110,
+      "_id": 110,
       "name": "Weezing",
       "stats": {
         "hp": 65,
@@ -2241,13 +2241,13 @@
       },
       "types": [
         {
-          "id": 8,
+          "_id": 8,
           "name": "Poison"
         }
       ]
     },
     {
-      "id": 111,
+      "_id": 111,
       "name": "Rhyhorn",
       "stats": {
         "hp": 80,
@@ -2259,17 +2259,17 @@
       },
       "types": [
         {
-          "id": 9,
+          "_id": 9,
           "name": "Ground"
         },
         {
-          "id": 13,
+          "_id": 13,
           "name": "Rock"
         }
       ]
     },
     {
-      "id": 112,
+      "_id": 112,
       "name": "Rhydon",
       "stats": {
         "hp": 105,
@@ -2281,17 +2281,17 @@
       },
       "types": [
         {
-          "id": 9,
+          "_id": 9,
           "name": "Ground"
         },
         {
-          "id": 13,
+          "_id": 13,
           "name": "Rock"
         }
       ]
     },
     {
-      "id": 113,
+      "_id": 113,
       "name": "Chansey",
       "stats": {
         "hp": 250,
@@ -2303,13 +2303,13 @@
       },
       "types": [
         {
-          "id": 1,
+          "_id": 1,
           "name": "Normal"
         }
       ]
     },
     {
-      "id": 114,
+      "_id": 114,
       "name": "Tangela",
       "stats": {
         "hp": 65,
@@ -2321,13 +2321,13 @@
       },
       "types": [
         {
-          "id": 4,
+          "_id": 4,
           "name": "Grass"
         }
       ]
     },
     {
-      "id": 115,
+      "_id": 115,
       "name": "Kangaskhan",
       "stats": {
         "hp": 105,
@@ -2339,13 +2339,13 @@
       },
       "types": [
         {
-          "id": 1,
+          "_id": 1,
           "name": "Normal"
         }
       ]
     },
     {
-      "id": 116,
+      "_id": 116,
       "name": "Horsea",
       "stats": {
         "hp": 30,
@@ -2357,13 +2357,13 @@
       },
       "types": [
         {
-          "id": 3,
+          "_id": 3,
           "name": "Water"
         }
       ]
     },
     {
-      "id": 117,
+      "_id": 117,
       "name": "Seadra",
       "stats": {
         "hp": 55,
@@ -2375,13 +2375,13 @@
       },
       "types": [
         {
-          "id": 3,
+          "_id": 3,
           "name": "Water"
         }
       ]
     },
     {
-      "id": 118,
+      "_id": 118,
       "name": "Goldeen",
       "stats": {
         "hp": 45,
@@ -2393,13 +2393,13 @@
       },
       "types": [
         {
-          "id": 3,
+          "_id": 3,
           "name": "Water"
         }
       ]
     },
     {
-      "id": 119,
+      "_id": 119,
       "name": "Seaking",
       "stats": {
         "hp": 80,
@@ -2411,13 +2411,13 @@
       },
       "types": [
         {
-          "id": 3,
+          "_id": 3,
           "name": "Water"
         }
       ]
     },
     {
-      "id": 120,
+      "_id": 120,
       "name": "Staryu",
       "stats": {
         "hp": 30,
@@ -2429,13 +2429,13 @@
       },
       "types": [
         {
-          "id": 3,
+          "_id": 3,
           "name": "Water"
         }
       ]
     },
     {
-      "id": 121,
+      "_id": 121,
       "name": "Starmie",
       "stats": {
         "hp": 60,
@@ -2447,17 +2447,17 @@
       },
       "types": [
         {
-          "id": 3,
+          "_id": 3,
           "name": "Water"
         },
         {
-          "id": 11,
+          "_id": 11,
           "name": "Psychic"
         }
       ]
     },
     {
-      "id": 122,
+      "_id": 122,
       "name": "Mr. Mime",
       "stats": {
         "hp": 40,
@@ -2469,13 +2469,13 @@
       },
       "types": [
         {
-          "id": 11,
+          "_id": 11,
           "name": "Psychic"
         }
       ]
     },
     {
-      "id": 123,
+      "_id": 123,
       "name": "Scyther",
       "stats": {
         "hp": 70,
@@ -2487,17 +2487,17 @@
       },
       "types": [
         {
-          "id": 12,
+          "_id": 12,
           "name": "Bug"
         },
         {
-          "id": 10,
+          "_id": 10,
           "name": "Flying"
         }
       ]
     },
     {
-      "id": 124,
+      "_id": 124,
       "name": "Jynx",
       "stats": {
         "hp": 65,
@@ -2509,17 +2509,17 @@
       },
       "types": [
         {
-          "id": 6,
+          "_id": 6,
           "name": "Ice"
         },
         {
-          "id": 11,
+          "_id": 11,
           "name": "Psychic"
         }
       ]
     },
     {
-      "id": 125,
+      "_id": 125,
       "name": "Electabuzz",
       "stats": {
         "hp": 65,
@@ -2531,13 +2531,13 @@
       },
       "types": [
         {
-          "id": 5,
+          "_id": 5,
           "name": "Electric"
         }
       ]
     },
     {
-      "id": 126,
+      "_id": 126,
       "name": "Magmar",
       "stats": {
         "hp": 65,
@@ -2549,13 +2549,13 @@
       },
       "types": [
         {
-          "id": 2,
+          "_id": 2,
           "name": "Fire"
         }
       ]
     },
     {
-      "id": 127,
+      "_id": 127,
       "name": "Pinsir",
       "stats": {
         "hp": 65,
@@ -2567,13 +2567,13 @@
       },
       "types": [
         {
-          "id": 12,
+          "_id": 12,
           "name": "Bug"
         }
       ]
     },
     {
-      "id": 128,
+      "_id": 128,
       "name": "Tauros",
       "stats": {
         "hp": 75,
@@ -2585,13 +2585,13 @@
       },
       "types": [
         {
-          "id": 1,
+          "_id": 1,
           "name": "Normal"
         }
       ]
     },
     {
-      "id": 129,
+      "_id": 129,
       "name": "Magikarp",
       "stats": {
         "hp": 20,
@@ -2603,13 +2603,13 @@
       },
       "types": [
         {
-          "id": 3,
+          "_id": 3,
           "name": "Water"
         }
       ]
     },
     {
-      "id": 130,
+      "_id": 130,
       "name": "Gyarados",
       "stats": {
         "hp": 95,
@@ -2621,17 +2621,17 @@
       },
       "types": [
         {
-          "id": 3,
+          "_id": 3,
           "name": "Water"
         },
         {
-          "id": 10,
+          "_id": 10,
           "name": "Flying"
         }
       ]
     },
     {
-      "id": 131,
+      "_id": 131,
       "name": "Lapras",
       "stats": {
         "hp": 130,
@@ -2643,17 +2643,17 @@
       },
       "types": [
         {
-          "id": 3,
+          "_id": 3,
           "name": "Water"
         },
         {
-          "id": 6,
+          "_id": 6,
           "name": "Ice"
         }
       ]
     },
     {
-      "id": 132,
+      "_id": 132,
       "name": "Ditto",
       "stats": {
         "hp": 48,
@@ -2665,13 +2665,13 @@
       },
       "types": [
         {
-          "id": 1,
+          "_id": 1,
           "name": "Normal"
         }
       ]
     },
     {
-      "id": 133,
+      "_id": 133,
       "name": "Eevee",
       "stats": {
         "hp": 55,
@@ -2683,13 +2683,13 @@
       },
       "types": [
         {
-          "id": 1,
+          "_id": 1,
           "name": "Normal"
         }
       ]
     },
     {
-      "id": 134,
+      "_id": 134,
       "name": "Vaporeon",
       "stats": {
         "hp": 130,
@@ -2701,13 +2701,13 @@
       },
       "types": [
         {
-          "id": 3,
+          "_id": 3,
           "name": "Water"
         }
       ]
     },
     {
-      "id": 135,
+      "_id": 135,
       "name": "Jolteon",
       "stats": {
         "hp": 65,
@@ -2719,13 +2719,13 @@
       },
       "types": [
         {
-          "id": 5,
+          "_id": 5,
           "name": "Electric"
         }
       ]
     },
     {
-      "id": 136,
+      "_id": 136,
       "name": "Flareon",
       "stats": {
         "hp": 65,
@@ -2737,13 +2737,13 @@
       },
       "types": [
         {
-          "id": 2,
+          "_id": 2,
           "name": "Fire"
         }
       ]
     },
     {
-      "id": 137,
+      "_id": 137,
       "name": "Porygon",
       "stats": {
         "hp": 65,
@@ -2755,13 +2755,13 @@
       },
       "types": [
         {
-          "id": 1,
+          "_id": 1,
           "name": "Normal"
         }
       ]
     },
     {
-      "id": 138,
+      "_id": 138,
       "name": "Omanyte",
       "stats": {
         "hp": 35,
@@ -2773,17 +2773,17 @@
       },
       "types": [
         {
-          "id": 13,
+          "_id": 13,
           "name": "Rock"
         },
         {
-          "id": 3,
+          "_id": 3,
           "name": "Water"
         }
       ]
     },
     {
-      "id": 139,
+      "_id": 139,
       "name": "Omastar",
       "stats": {
         "hp": 70,
@@ -2795,17 +2795,17 @@
       },
       "types": [
         {
-          "id": 13,
+          "_id": 13,
           "name": "Rock"
         },
         {
-          "id": 3,
+          "_id": 3,
           "name": "Water"
         }
       ]
     },
     {
-      "id": 140,
+      "_id": 140,
       "name": "Kabuto",
       "stats": {
         "hp": 30,
@@ -2817,17 +2817,17 @@
       },
       "types": [
         {
-          "id": 13,
+          "_id": 13,
           "name": "Rock"
         },
         {
-          "id": 3,
+          "_id": 3,
           "name": "Water"
         }
       ]
     },
     {
-      "id": 141,
+      "_id": 141,
       "name": "Kabutops",
       "stats": {
         "hp": 60,
@@ -2839,17 +2839,17 @@
       },
       "types": [
         {
-          "id": 13,
+          "_id": 13,
           "name": "Rock"
         },
         {
-          "id": 3,
+          "_id": 3,
           "name": "Water"
         }
       ]
     },
     {
-      "id": 142,
+      "_id": 142,
       "name": "Aerodactyl",
       "stats": {
         "hp": 80,
@@ -2861,17 +2861,17 @@
       },
       "types": [
         {
-          "id": 13,
+          "_id": 13,
           "name": "Rock"
         },
         {
-          "id": 10,
+          "_id": 10,
           "name": "Flying"
         }
       ]
     },
     {
-      "id": 143,
+      "_id": 143,
       "name": "Snorlax",
       "stats": {
         "hp": 160,
@@ -2883,13 +2883,13 @@
       },
       "types": [
         {
-          "id": 1,
+          "_id": 1,
           "name": "Normal"
         }
       ]
     },
     {
-      "id": 144,
+      "_id": 144,
       "name": "Articuno",
       "stats": {
         "hp": 90,
@@ -2901,17 +2901,17 @@
       },
       "types": [
         {
-          "id": 6,
+          "_id": 6,
           "name": "Ice"
         },
         {
-          "id": 10,
+          "_id": 10,
           "name": "Flying"
         }
       ]
     },
     {
-      "id": 145,
+      "_id": 145,
       "name": "Zapdos",
       "stats": {
         "hp": 90,
@@ -2923,17 +2923,17 @@
       },
       "types": [
         {
-          "id": 5,
+          "_id": 5,
           "name": "Electric"
         },
         {
-          "id": 10,
+          "_id": 10,
           "name": "Flying"
         }
       ]
     },
     {
-      "id": 146,
+      "_id": 146,
       "name": "Moltres",
       "stats": {
         "hp": 90,
@@ -2945,17 +2945,17 @@
       },
       "types": [
         {
-          "id": 2,
+          "_id": 2,
           "name": "Fire"
         },
         {
-          "id": 10,
+          "_id": 10,
           "name": "Flying"
         }
       ]
     },
     {
-      "id": 147,
+      "_id": 147,
       "name": "Dratini",
       "stats": {
         "hp": 41,
@@ -2967,13 +2967,13 @@
       },
       "types": [
         {
-          "id": 16,
+          "_id": 16,
           "name": "Dragon"
         }
       ]
     },
     {
-      "id": 148,
+      "_id": 148,
       "name": "Dragonair",
       "stats": {
         "hp": 61,
@@ -2985,13 +2985,13 @@
       },
       "types": [
         {
-          "id": 16,
+          "_id": 16,
           "name": "Dragon"
         }
       ]
     },
     {
-      "id": 149,
+      "_id": 149,
       "name": "Dragonite",
       "stats": {
         "hp": 91,
@@ -3003,17 +3003,17 @@
       },
       "types": [
         {
-          "id": 16,
+          "_id": 16,
           "name": "Dragon"
         },
         {
-          "id": 10,
+          "_id": 10,
           "name": "Flying"
         }
       ]
     },
     {
-      "id": 150,
+      "_id": 150,
       "name": "Mewtwo",
       "stats": {
         "hp": 106,
@@ -3025,13 +3025,13 @@
       },
       "types": [
         {
-          "id": 11,
+          "_id": 11,
           "name": "Psychic"
         }
       ]
     },
     {
-      "id": 151,
+      "_id": 151,
       "name": "Mew",
       "stats": {
         "hp": 100,
@@ -3046,7 +3046,7 @@
   ],
   "trainers": [
     {
-      "id": 1,
+      "_id": 1,
       "name": "Ash",
       "badges": 9,
       "pokemonIds": [
@@ -3059,7 +3059,7 @@
       ]
     },
     {
-      "id": 2,
+      "_id": 2,
       "name": "Brock",
       "badges": 1,
       "pokemonIds": [
@@ -3068,7 +3068,7 @@
       ]
     },
     {
-      "id": 3,
+      "_id": 3,
       "name": "Misty",
       "badges": 2,
       "pokemonIds": [
@@ -3077,7 +3077,7 @@
       ]
     },
     {
-      "id": 4,
+      "_id": 4,
       "name": "Lt. Surge",
       "badges": 3,
       "pokemonIds": [
@@ -3085,7 +3085,7 @@
       ]
     },
     {
-      "id": 5,
+      "_id": 5,
       "name": "Erika",
       "badges": 4,
       "pokemonIds": [
@@ -3095,7 +3095,7 @@
       ]
     },
     {
-      "id": 6,
+      "_id": 6,
       "name": "Koga",
       "badges": 5,
       "pokemonIds": [
@@ -3106,7 +3106,7 @@
       ]
     },
     {
-      "id": 7,
+      "_id": 7,
       "name": "Sabrina",
       "badges": 6,
       "pokemonIds": [
@@ -3116,7 +3116,7 @@
       ]
     },
     {
-      "id": 8,
+      "_id": 8,
       "name": "Blaine",
       "badges": 7,
       "pokemonIds": [
@@ -3126,7 +3126,7 @@
       ]
     },
     {
-      "id": 9,
+      "_id": 9,
       "name": "Giovanni",
       "badges": 8,
       "pokemonIds": [
@@ -3138,7 +3138,7 @@
       ]
     },
     {
-      "id": 10,
+      "_id": 10,
       "name": "Gary",
       "badges": 9,
       "pokemonIds": [
@@ -3151,7 +3151,7 @@
       ]
     },
     {
-      "id": 11,
+      "_id": 11,
       "name": "Team Rocket",
       "badges": 0,
       "pokemonIds": [
@@ -3161,7 +3161,7 @@
       ]
     },
     {
-      "id": 12,
+      "_id": 12,
       "name": "Lance",
       "badges": 9,
       "pokemonIds": [
